@@ -1276,6 +1276,11 @@
 			"url": "https://polypane.com/"
 		},
 		{
+			"title": "Prism",
+			"description": "See how translated checkout labels wrap or get cut off when you increase the text size to 200%.",
+			"url": "https://thamaraiselvans2005.github.io/prism/"
+		},
+		{
 			"title": "Sa11y",
 			"description": "Sa11y is an accessibility quality assurance tool that visually highlights common accessibility and usability issues. Geared towards content authors, Sa11y indicates errors or warnings at the source with a simple tooltip on how to fix.",
 			"additional": "Toronto Metropolitan University",
